@@ -1,16 +1,30 @@
-# student_attendance_app
+# Student Attendance App
 
-A new Flutter project.
+A Flutter app for taking attendance and storing it locally.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Import students from an Excel file
+- Mark students present or absent
+- Attendance saved in a local SQLite database
+- Clear stored data from the app
+- Shortcut to the AnyDesk website for support
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter, Dart, SQLite (sqflite), excel, file_picker
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+```bash
+git clone https://github.com/Aditya7594/student_attendance_app.git
+cd student_attendance_app
+flutter pub get
+flutter run
+```
+
+The repository includes `sample_students.csv` as example data.
+
+---
+
+Built by [Aditya Nayak](https://github.com/Aditya7594)
